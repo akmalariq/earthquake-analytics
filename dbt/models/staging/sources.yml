@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: earthquakes
+    database: "{{ env_var('GCP_PROJECT_ID') }}"
+    schema: earthquakes
+    tables:
+      - name: earthquakes
+        description: "Materialized BigQuery table loaded from GCS parquet files"

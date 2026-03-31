@@ -1,0 +1,11 @@
+[project]
+name = "earthquake-ingestion"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2.0",
+    "pyarrow>=19.0.0",
+    "requests>=2.32.0",
+    "google-cloud-storage>=2.18.0",
+    "google-cloud-bigquery>=3.41.0",
+]
